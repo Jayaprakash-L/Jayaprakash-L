@@ -56,7 +56,7 @@ I enjoy building software, exploring new technologies, and solving problems thro
 ## `$ featured-projects`
 
 ### 01. AutoML Web Application
-
+<p align="center">   <a href="https://github.com/Jayaprakash-L/Automl">     <img src="https://raw.githubusercontent.com/Jayaprakash-L/Automl/main/banner.png" width="90%" alt="AutoML project banner" />   </a> </p>
 **Technologies:** Python · Next.js · React · TypeScript · Prisma · PostgreSQL · scikit-learn
 
 A web-based machine learning platform focused on simplifying the machine learning workflow.
@@ -70,7 +70,7 @@ A web-based machine learning platform focused on simplifying the machine learnin
 [View Repository →](https://github.com/Jayaprakash-L/Automl)
 
 ### 02. Agile Scrum Master Application
-
+<p align="center">   <img src="https://raw.githubusercontent.com/Jayaprakash-L/Agile_Scrum_Master/production/sprint.gif" width="90%" alt="Agile Scrum Master application demo" /> </p>
 **Technologies:** Java · Spring Boot · Next.js · PostgreSQL · Redis
 
 An application focused on supporting Agile project management and Scrum workflows.
