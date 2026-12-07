@@ -1,130 +1,143 @@
 # JAYAPRAKASH L
 
-### `Computer Science Student | Software Developer | ML Enthusiast`
+### Computer Science Student | Software Developer | Machine Learning Enthusiast
 
-Building software, exploring machine learning, and turning ideas into practical applications.
+I enjoy building software, exploring intelligent systems, and understanding the engineering behind scalable applications.
 
-
-\
-
+[LinkedIn](https://linkedin.com/in/jayaprakash2405) · [GitHub](https://github.com/Jayaprakash-L) · [Email](mailto:jayaprakashl2465@gmail.com)
 
 ---
 
-## `$ whoami`
+## About Me
 
-I'm Jayaprakash, a Computer Science undergraduate at **REVA University, Bengaluru**, interested in software engineering, backend development, and machine learning.
+I'm Jayaprakash, a Computer Science undergraduate at **REVA University, Bengaluru**.
 
-I enjoy understanding how systems work, experimenting with new technologies, and developing applications that solve practical problems.
+My interests lie in software engineering, backend development, full-stack applications, and machine learning. I enjoy working with different technologies, understanding system architecture, and turning ideas into functional applications.
 
-- 🎓 B.Tech in Computer Science (2023–2027)
+- 🎓 B.Tech Computer Science | 2023–2027
 - 📍 Bengaluru, India
-- 💻 Interested in Software Development and Machine Learning
-- 🌱 Currently strengthening my programming and development skills
-- 🎯 Focused on building practical projects and improving problem-solving abilities
+- 💻 Interested in backend engineering and full-stack development
+- 🤖 Exploring machine learning and AI-powered applications
+- 🌱 Continuously learning through projects and experimentation
 
 ---
 
-## `$ tech --stack`
+## Technical Skills
 
-**Programming Languages**
-
-
-
-\
-
-
-**Web Development**
-
-\
-
-
-**Backend & Database**
-
-
-\
-
-
-**Tools**
-
-\
-
+| Category | Technologies |
+|---|---|
+| Languages | Java, Python, C++, C |
+| Web | HTML, CSS, JavaScript, TypeScript |
+| Backend | Spring Boot, Flask, FastAPI, Node.js |
+| Frontend | React, Next.js |
+| Databases | MySQL, PostgreSQL, Neon |
+| ML / AI | scikit-learn, pandas, Gemini API, Groq |
+| Tools | Git, GitHub, Prisma, Docker, Redis |
 
 ---
 
-## `$ ls ./projects`
+## Selected Projects
 
-### 01. AutoML Web Application
+### 01. AutoML — Intelligent Machine Learning Platform
 
-**Machine Learning | Python | Flask | Neon**
+[Repository](https://github.com/Jayaprakash-L/Automl) · [Live Demo](https://automl-voidcoders.vercel.app/)
 
-A web-based AutoML platform designed to simplify the machine learning workflow.
+A machine-learning platform designed to simplify the model development lifecycle, allowing users to work with datasets, train models, evaluate performance, and explore model outputs through a web interface.
 
-- Developed backend services for data processing, model training, and prediction.
-- Automated preprocessing, model selection, and tuning.
-- Added dataset uploads, visualizations, and result tracking.
+**Engineering overview**
 
-[View Repository →](https://github.com/Jayaprakash-L/Automl)
+- Dataset upload and management workflows.
+- Automated preprocessing and model training.
+- Model evaluation and performance visualization.
+- Isolated Python execution through E2B sandboxes.
+- AI-assisted ML guidance using Google Gemini.
+- Model storage and database integration.
 
-### 02. Agile Scrum Master Application
+**Technology stack**
 
-**Backend Development | Java | Spring Boot | Neon**
-
-A Scrum management application designed to support project tracking and team collaboration.
-
-- Developed RESTful APIs using Spring Boot.
-- Implemented user and task management workflows.
-- Added role-based access and sprint/task tracking.
-
-[View Repository →](https://github.com/Jayaprakash-L/Agile_Scrum_Master)
+`Next.js` `React` `TypeScript` `Python` `scikit-learn` `E2B` `Prisma` `PostgreSQL` `Gemini`
 
 ---
 
-## `$ cat achievements.log`
+### 02. Agile Scrum Master — AI-powered Sprint Management
+
+[Repository](https://github.com/Jayaprakash-L/Agile_Scrum_Master)
+
+An AI-powered Scrum management system designed to automate sprint planning, task assignment, monitoring, and engineering workflow coordination.
+
+**Engineering overview**
+
+- Modular frontend and backend architecture.
+- Express API gateway and FastAPI AI service.
+- LLM-powered sprint planning using Groq.
+- Multi-tenant PostgreSQL database architecture.
+- Event-driven automation using Inngest.
+- Background job processing using BullMQ and Redis.
+- Real-time updates through Socket.IO.
+
+**Technology stack**
+
+`Next.js` `React` `Node.js` `Express` `FastAPI` `Python` `PostgreSQL` `Redis` `BullMQ` `Inngest` `Groq`
+
+---
+
+## Engineering Interests
+
+- Backend architecture and REST API design
+- Database design and management
+- Full-stack application development
+- Machine learning workflows
+- Distributed systems and event-driven architecture
+- Problem solving and software engineering fundamentals
+
+---
+
+## Achievements & Activities
 
 - Participated in HACC-IT college-level hackathon.
-- Participated in SOLARIS X Grand Hackathon – LUMINUS 2026 at RNSIT.
-- Developed a developer tool focused on coding efficiency, debugging, and workflow management during the hackathon.
+- Participated in SOLARIS X Grand Hackathon — LUMINUS 2026 at RNSIT.
+- Collaborated on developing a developer tool focused on coding efficiency, debugging, and workflow management.
 
 ---
 
-## `$ cat certifications.txt`
+## Certifications
 
 **SWAYAM – NPTEL**
 
-Art of C Programming – University of Calicut
+Art of C Programming — University of Calicut
 
 Consolidated Score: **76%**
 
 ---
 
-## `$ education --details`
+## Education
 
-| Qualification  | Institution           | Year      | Score  |
-| -------------- | --------------------- | --------- | ------ |
-| B.Tech CSE     | REVA University       | 2023–2027 | 8.9/10 |
+| Qualification | Institution | Year | Score |
+|---|---|---|---|
+| B.Tech Computer Science | REVA University | 2023–2027 | 8.9/10 |
 | Pre-University | Presidency PU College | 2021–2023 | 88.16% |
-| SSLC           | Sindhi High School    | 2021      | 78.6%  |
+| SSLC | Sindhi High School | 2021 | 78.6% |
 
 ---
 
-## `$ git status`
+## GitHub Activity
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jayaprakash-L&show_icons=true&theme=github_dark&hide_border=true)
 
-
-
-
----
-
-## `$ connect --with-me`
-
-I'm always interested in learning, collaborating, and building useful software.
-
-- **LinkedIn:** [jayaprakash2405](https://linkedin.com/in/jayaprakash2405)
-- **GitHub:** [Jayaprakash-L](https://github.com/Jayaprakash-L)
-- **Email:** [jayaprakashl2465@gmail.com](mailto\:jayaprakashl2465@gmail.com)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jayaprakash-L&layout=compact&theme=github_dark&hide_border=true)
 
 ---
 
-\<p align="center">   \<i>"Great software is built one thoughtful line of code at a time."\</i> \</p>
+## Connect
 
-\<p align="center">   \<sub>Designed and maintained by Jayaprakash L.\</sub> \</p>
+I'm interested in learning, collaborating on meaningful projects, and exploring opportunities in software development.
+
+- LinkedIn: [jayaprakash2405](https://linkedin.com/in/jayaprakash2405)
+- GitHub: [Jayaprakash-L](https://github.com/Jayaprakash-L)
+- Email: [jayaprakashl2465@gmail.com](mailto:jayaprakashl2465@gmail.com)
+
+---
+
+<p align="center">
+  <i>Building, learning, experimenting — one project at a time.</i>
+</p>
