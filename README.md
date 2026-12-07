@@ -70,7 +70,9 @@ A web-based machine learning platform focused on simplifying the machine learnin
 [View Repository →](https://github.com/Jayaprakash-L/Automl)
 
 ### 02. Agile Scrum Master Application
-<p align="center">   <img src="https://raw.githubusercontent.com/Jayaprakash-L/Agile_Scrum_Master/production/sprint.gif" width="90%" alt="Agile Scrum Master application demo" /> </p>
+<p align="center">
+  <img src="./sprint.gif" width="95%" alt="Agentic Scrum Manager demo" />
+</p>
 **Technologies:** Java · Spring Boot · Next.js · PostgreSQL · Redis
 
 An application focused on supporting Agile project management and Scrum workflows.
